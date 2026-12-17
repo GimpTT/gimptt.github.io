@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="resources/Frame 1.svg" type="image/x-icon">
+    <title>Musix</title>
+</head>
+<body>
+    <div class="topBar">
+        <div class="image"></div>
+        <div class="title"></div>
+        <div class="artist"></div>
+        <div class="btnPanel">
+            <div class="shuffle sideBarIcon notActive"></div>
+            <div class="loop sideBarIcon notActive"></div>
+            <div class="uploadToggle sideBarIcon"></div>
+            <div class="queue sideBarIcon" style="width: 38px; height: 38px;"></div>
+        </div>
+        <div class="innerRadius"></div>
+    </div>
+    <div class="sideBar">
+        <audio src="" style="display: none;"></audio>
+        <div class="trackBar">
+            <div class="progress">
+                <div class="dragBall"></div>
+            </div>
+        </div>
+        <div class="seekFwd sideBarIcon"></div>
+        <div class="pause sideBarIcon"></div>
+        <div class="seekBck sideBarIcon"></div>
+    </div>
+    <div class="mainArea">
+
+    <div class="listView">
+    </div>
+        <div class="itemView off">
+            <div class="currentlyPlayingContainer">
+                <div class="currentlyPlayingArt">
+
+                </div>
+                <div class="currentlyPlayingArtFG">
+
+                </div>
+            </div>
+            
+            <div class="queueSide">
+            </div>
+        </div>
+        <div class="upload off">
+            <input id="zipFile" type="file" accept=".zip,application/zip" style="display: none;">
+            <input type="text" class="playlistInp" id="name" placeholder="Playlist Name">
+            <input type="text" class="playlistInp" id="creator" placeholder="Playlist Creator">
+            <div class="uploadBTN disabled" style="z-index: 199"><div style="z-index: 201;">Upload ZIP of MP3s</div>
+                <div class="uploadProgress" style="z-index: 200;"></div>
+            </div>
+            <div class="resultsHolder">
+                
+
+            </div>
+            <div class="finishBTN disabled">Finish</div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/dexie/dist/dexie.js"></script>
+    <script src="scripts/UIClasses.js"></script>
+    <script src="scripts/basicNav.js"></script>
+    <script src="scripts/playbackManager.js"></script>
+    <script type="module" src="scripts/upload.js"></script>
+    <script src="scripts/dbManager.js"></script>
+</body>
+</html>
